@@ -3,6 +3,11 @@
 All notable changes to the skills and the configuration contract.
 Contract version bumps are called out explicitly.
 
+## Unreleased
+
+### Changed
+- The CI guard templates in `init-app/references/ci-guard.md` run on Node 24 (GitHub Actions `node-version: 24`, Azure Pipelines `versionSpec: '24.x'`), the current LTS line. Documentation only; contract version stays 1.
+
 ## v0.1.8
 
 ### Fixed
