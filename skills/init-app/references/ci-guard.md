@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - name: Fail on locally modified vendored skills
         run: |
           npx --yes skills list --json > skills-status.json
@@ -49,7 +49,7 @@ pool:
 steps:
   - task: NodeTool@0
     inputs:
-      versionSpec: '22.x'
+      versionSpec: '24.x'
   - script: |
       npx --yes skills list --json > skills-status.json
       node -e '
