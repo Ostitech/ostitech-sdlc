@@ -30,7 +30,7 @@ Vendored, pinned to a release, copied rather than symlinked so it works on
 Windows without Developer Mode:
 
 ```bash
-npx skills add ostitech/ostitech-sdlc@v0.1.8 -s '*' -a claude-code universal -y --copy
+npx skills add ostitech/ostitech-sdlc@v0.1.9 -s '*' -a claude-code universal -y --copy
 ```
 
 `-s '*'` takes every skill, `-a claude-code universal` writes them to
